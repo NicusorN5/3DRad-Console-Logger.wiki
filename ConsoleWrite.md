@@ -30,4 +30,4 @@ iDLLCall(DLLHandle,"ConsoleWrite",0);
 ```
 # Notes
 
-This function doesn't add a new line. Either use the ASCII constants in the strings or use [https://github.com/NicusorN5/3DRad-Console-Logger/wiki/ConsoleWriteLine](ConsoleWriteLine)
+This function doesn't add a new line. Either use the ASCII constants in the strings or use  [ConsoleWriteLine](https://github.com/NicusorN5/3DRad-Console-Logger/wiki/ConsoleWriteLine)
