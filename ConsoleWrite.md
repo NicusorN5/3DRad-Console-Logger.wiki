@@ -5,7 +5,7 @@ Write some text to the console.
 void ConsoleWrite(string);
 ```
 # Arguments
-`arg[0]` = `bool` : Toggle value. 0 = false, 1 = true.
+`arg[0->strlen(str)]` - The filename string. See String to float array algorithm
 
 # Using this function inside 3D Rad
 ```cpp
