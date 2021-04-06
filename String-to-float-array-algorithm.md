@@ -36,6 +36,7 @@ Null terminate the string.
    iDLLArraySet(i+1,0);
 ```
 We finished our job. We return the length in case it might be used elsewhere, like an extra string parameter.
+```cpp
    return lim;
 }
 ```
