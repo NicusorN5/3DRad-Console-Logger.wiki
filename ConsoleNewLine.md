@@ -1,13 +1,13 @@
-Writes a new line into the console.
+Inserts a new line into the console.
 
 # Function definition mnemonic
 ```cpp
-void ConsoleWriteLine();
+void ConsoleNewLine();
 ```
 # Arguments
 No arguments needed.
 
 # Using this function inside 3D Rad
 ```cpp
-iDLLCall(DLLHandle,"ConsoleWriteLine",0);
+iDLLCall(DLLHandle,"ConsoleNewLine",0);
 ```
