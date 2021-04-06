@@ -6,7 +6,7 @@ void ConsoleSetLogFile(string filename);
 ```c
 
 # Arguments
-`arg[0->strlen(str)]` - The filename string. See (insert string to float array algorithm link)
+`arg[0->strlen(str)]` - The filename string. See [String to float array algorithm](https://github.com/NicusorN5/3DRad-Console-Logger/wiki/ConsoleSetLogFile/StringToFloatAlgorithm)
 
 # Using this function inside 3D Rad
 ```cpp
