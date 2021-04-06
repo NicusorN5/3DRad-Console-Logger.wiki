@@ -1,6 +1,6 @@
 Sets the filename of the log file. If not set, the default filename is `3DRadConsoleLogger.log`.
 
-#Function definition mnemonic
+# Function definition mnemonic
 ```cpp
 void ConsoleSetLogFile(string filename);
 ```c
