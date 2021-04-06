@@ -6,6 +6,7 @@ void ConsolePrintColouredText(int,string);
 ```
 # Arguments
 `arg[0]` - Colour code. See the notes.
+
 `arg[1->strlen(str)]` - The filename string. See String to float array algorithm
 
 # Using this function inside 3D Rad
@@ -34,4 +35,4 @@ iDLLCall(DLLHandle,"ConsolePrintColouredText",0);
 
 1.) To insert a color as an argument, you'll have to convert from hexadecimal to base 10 the color code.
 
-A list of colors is [here](https://www.geeksforgeeks.org/color-cmd-command/).
+2.) A list of colors is [here](https://www.geeksforgeeks.org/color-cmd-command/).
