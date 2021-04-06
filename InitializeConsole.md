@@ -4,7 +4,7 @@ Initializes the console, so writing values is possible.
 ```cpp
 void InitializeConsole();
 ```
-#Arguments
+# Arguments
 No arguments needed.
 
 # Using this function inside 3D Rad
@@ -12,7 +12,7 @@ No arguments needed.
 iDLLCall(DLLHandle,"InitializeConsole",0);
 ```
 
-#Notes
+# Notes
 1.)To deinitialize the console, see [ConsoleUnload](https://github.com/NicusorN5/3DRad-Console-Logger/wiki/ConsoleUnload). 
 
 2.) Not using ConsoleUnload will result in the console still being open while editing the project.
