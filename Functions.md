@@ -1,4 +1,4 @@
-#Usage methods
+# Usage methods
 [String to float array algorithm](https://github.com/NicusorN5/3DRad-Console-Logger/wiki/String-to-float-array-algorithm)
 
 # Functions
