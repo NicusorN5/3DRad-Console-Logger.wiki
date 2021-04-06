@@ -3,7 +3,7 @@ Sets the filename of the log file. If not set, the default filename is `3DRadCon
 # Function definition mnemonic
 ```cpp
 void ConsoleSetLogFile(string filename);
-```c
+```
 
 # Arguments
 `arg[0->strlen(str)]` - The filename string. See [String to float array algorithm](https://github.com/NicusorN5/3DRad-Console-Logger/wiki/ConsoleSetLogFile/StringToFloatAlgorithm)
