@@ -9,7 +9,8 @@ I will explain each line of this script to fully understand it.
 This, below is just the function declaration. Nothing intereting.
 ```cpp
 int SetTextParam(string text,int offset)
-{```
+{
+```
 
 A for loop that clears old data.
 ```cpp
