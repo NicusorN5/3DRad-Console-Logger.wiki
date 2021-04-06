@@ -1,9 +1,11 @@
+Toggles the writing to file feature. (Untested)
+
 # Function definition mnemonic
 ```c
 void ConsoleSetWriteToFile(bool);
 ```
 #Arguments
-`arg[0]` = `bool` : Toggles the writing to file feature. (Untested)
+`arg[0]` = `bool` : Toggle value. 0 = false, 1 = true.
 
 # Using this function inside 3D Rad
 ```c
