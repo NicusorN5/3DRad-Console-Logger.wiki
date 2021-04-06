@@ -5,7 +5,7 @@ Write some text to the console.
 void ConsoleWrite(string);
 ```
 # Arguments
-`arg[0->strlen(str)]` - The filename string. See String to float array algorithm
+`arg[0->strlen(str)]` - The filename string. See [String to float array algorithm](https://github.com/NicusorN5/3DRad-Console-Logger/wiki/String-to-float-array-algorithm)
 
 # Using this function inside 3D Rad
 ```cpp
