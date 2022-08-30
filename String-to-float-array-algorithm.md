@@ -6,7 +6,7 @@ I will explain each line of this script to fully understand it.
 
 # How does it work?
 
-This, below is just the function declaration. Nothing intereting.
+This, below is just the function declaration. Nothing interesting.
 ```cpp
 int SetTextParam(string text,int offset)
 {
